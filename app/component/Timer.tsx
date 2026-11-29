@@ -53,14 +53,25 @@ function TimerDisplay({ sealedQuery }: Props) {
     const displayHours = String(hours12).padStart(2, "0");
     const displayMinutes = String(minutes).padStart(2, "0");
 
+    // 14時台（PM 02:00〜02:59）の間表示する
+    // ※「14:00の1分間だけ」なら hours24 === 14 && minutes === 0
+    // ※「14:00以降ずっと」なら hours24 >= 14
+    const showMessage = hours24 === 14 && minutes === 0;
+
     return (
-        <div className="flex h-screen w-full items-center justify-center bg-[#6a7260] text-[#1a1f16]">
-            <p className={`${dseg14.className} text-[80px] font-bold`}>{period}</p>
-            <div className={`${dseg.className} flex items-center text-[240px] tracking-[-0.08em]`}>
-                <span>{displayHours}</span>
-                <span className={currentSeconds % 2 === 0 ? "opacity-100" : "opacity-0"}>:</span>
-                <span>{displayMinutes}</span>
+        <div className="flex h-screen w-full flex-col items-center justify-center bg-[#6a7260] text-[#1a1f16]">
+            <div className="flex items-center">
+                <p className={`${dseg14.className} text-[80px] font-bold`}>{period}</p>
+                <div className={`${dseg.className} flex items-center text-[240px] tracking-[-0.08em]`}>
+                    <span>{displayHours}</span>
+                    <span className={currentSeconds % 2 === 0 ? "opacity-100" : "opacity-0"}>:</span>
+                    <span>{displayMinutes}</span>
+                </div>
             </div>
+
+            {showMessage && (
+                <p className="mt-6 text-4xl font-bold tracking-widest">password</p>
+            )}
         </div>
     );
 }
