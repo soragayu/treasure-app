@@ -70,7 +70,7 @@ function TimerDisplay({ sealedQuery }: Props) {
             </div>
 
             {showMessage && (
-                <p className="mt-6 text-4xl font-bold tracking-widest">password</p>
+                <p className="mt-6 text-4xl font-bold tracking-widest">password; アルファ</p>
             )}
         </div>
     );
