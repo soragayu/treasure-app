@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Time() {
     return (
-        <div className="w-full p-8 flex flex-col items-center gap-8">
+        <div className="w-full p-8 bg-white flex flex-col items-center gap-8">
             <p >SKY<span className="text-[#16b9e7]">.トリップ</span></p>
             <div className="w-full max-w-100">
                 <Image src="/rondon.jpg" alt="rondon" width={1206} height={896} />
