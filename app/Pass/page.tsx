@@ -38,7 +38,7 @@ export default function Pass() {
 
     return (
         <div className="w-full h-screen flex flex-col items-center">
-            <div className="w-full max-w-100 py-8 flex flex-col gap-8">
+            <div className="w-full max-w-100 p-8 flex flex-col gap-8">
                 <div className="w-full py-2 border-b border-[#182331] flex flex-col">
                     <p className="text-[#02e5a0] text-base font-bold">SEC-CAM TERMINAL</p>
                     <p className="text-[#94a3b8] text-sm">STATUS: normal</p>
