@@ -38,12 +38,12 @@ export default function Pass() {
 
     return (
         <div className="w-full h-screen flex justify-center">
-            <div className="w-full max-w-100 p-3 flex flex-col gap-2">
+            <div className="w-full max-w-100 p-8 flex flex-col gap-6">
                 <div className="w-full pb-2 border-b border-[#182331] flex flex-col">
                     <p className="text-[#02e5a0] text-base font-bold">SEC-CAM TERMINAL</p>
                     <p className="text-[#94a3b8] text-sm">STATUS: normal</p>
                 </div>
-                <div className="w-full flex flex-col gap-1">
+                <div className="w-full flex flex-col gap-4">
                     <div className="w-full flex justify-between">
                         <p className="text-[#94a3b8] text-base">01 // TARGET CAMERA</p>
                         <p className="text-[#02e5a0] text-base">場所を選択</p>
@@ -61,7 +61,7 @@ export default function Pass() {
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                 </div>
-                <div className="w-full flex flex-col gap-1">
+                <div className="w-full flex flex-col gap-4">
                     <div className="w-full flex justify-between">
                         <p className="text-[#94a3b8] text-base">02 // RECORDING DATE</p>
                         <p className="text-[#02e5a0] text-base">日にちを選択</p>
@@ -81,7 +81,7 @@ export default function Pass() {
                         </div>
                     </div>
                 </div>
-                <div className="w-full flex flex-col gap-1 p-4 border border-[#94a3b8] bg-[#111822] rounded-xl">
+                <div className="w-full flex flex-col gap-4 p-5 border border-[#94a3b8] bg-[#111822] rounded-xl">
                     <div className="w-full flex justify-between">
                         <p className="text-[#94a3b8] text-sm">03 // TIME PASSCODE</p>
                         <p className="text-[#02e5a0] text-sm">{CAMERAS[camera - 1].cameraNumber} {CAMERAS[camera - 1].name}</p>
