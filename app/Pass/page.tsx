@@ -27,15 +27,17 @@ export default function Pass() {
     const [video, setVideo] = useState<number>(0);
 
     const handleUnlock = () => {
-        if (camera === 1 && date === 2 && password === "アルファ") {
+        if (camera === 1 && date === 2 && password === "イプシロン") {
             setVideo(1);
             alert("12:00")
-        } else if (camera === 5 && date === 2 && password === "ベータ") {
+        } else if (camera === 5 && date === 2 && password === "シグマ") {
             setVideo(2);
         } else if (camera === 4 && date === 3 && password === "ガンマ") {
             setVideo(3);
+        } else if (camera === 1 && date === 3 && password === "ラムダ") {
+            setVideo(4);
         } else {
-            alert("映像はありません");
+            alert("映像がありません");
         }
     }
 
@@ -109,7 +111,7 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-lg font-bold">12:00 太子倉庫</p>
+                            <p className="text-white text-lg font-bold">5:00 太子倉庫</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
                     </div>
@@ -118,7 +120,7 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-lg font-bold">12:00 大阪警察署</p>
+                            <p className="text-white text-lg font-bold">18:00 大阪警察署</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
                     </div>
@@ -127,7 +129,16 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-lg font-bold">12:00 万博公園</p>
+                            <p className="text-white text-lg font-bold">3:00 万博公園</p>
+                            <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
+                        </div>
+                    </div>
+                ) : null}
+                {video === 4 ? (
+                    <div className="w-full flex flex-col gap-4">
+                        <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
+                        <div>
+                            <p className="text-white text-lg font-bold">11:00 太子倉庫</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
                     </div>
