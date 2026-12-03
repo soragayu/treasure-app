@@ -29,6 +29,22 @@ export default function RemotePage() {
                 </button>
             </div>
 
+            {/* 10分の操作 */}
+            <div className="flex w-full max-w-xs gap-4">
+                <button
+                    onClick={() => updateOffset(-600)}
+                    className="flex-1 rounded-xl bg-neutral-700 py-5 text-xl font-bold active:scale-95"
+                >
+                    -10分
+                </button>
+                <button
+                    onClick={() => updateOffset(600)}
+                    className="flex-1 rounded-xl bg-emerald-600/90 py-5 text-xl font-bold active:scale-95"
+                >
+                    +10分
+                </button>
+            </div>
+
             {/* 時間の操作 */}
             <div className="flex w-full max-w-xs gap-4">
                 <button
