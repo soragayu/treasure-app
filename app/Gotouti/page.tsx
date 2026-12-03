@@ -12,8 +12,8 @@ export default function Gotouti() {
             <div className="w-full max-w-100 relative">
                 <Image src="/japan.jpg" alt="japan" width={2108} height={2016} />
                 <div className={`w-full absolute p-4 text-white ${mincho.className} inset-0 items-center justify-center flex flex-col gap-4`}>
-                    <p className="text-2xl">23時頃に出合うワカセひろば</p>
-                    <p className="text-sm">日本には面白い方言がたくさんあるということをご存知ですか？</p>
+                    <p className="text-2xl">日本の素晴らしき言葉の文化</p>
+                    <p className="text-sm">卓の上で時々計画を！二十時頃に集合やわ、せやろ？</p>
                 </div>
             </div>
             <div className="w-full max-w-100"><Image src="/art.png" alt="art" width="1206" height="1062" className="w-full" /></div>
@@ -31,12 +31,12 @@ export default function Gotouti() {
                 <Image src="/akita.jpg" alt="okinawa" width={500} height={375} />
                 <p className="text-sm font-semibold">第二位</p>
                 <p className="text-lg font-bold">名っこ(秋田の方言)</p>
-                <p className="text-base">『タイトル』を意味する言葉。根っこみたいでかわいいね！</p>
+                <p className="text-base">『副題』を意味する言葉。根っこみたいでかわいいね！</p>
             </div>
             <div className="w-4/5 max-w-100 p-4 shadow-[0_2px_8px_rgba(0,0,0,0.08)] flex flex-col gap-4">
                 <Image src="/hirosima.jpg" alt="okinawa" width={640} height={426} />
                 <p className="text-sm font-semibold">第三位</p>
-                <p className="text-lg font-bold">じゃけ(広島の方言)</p>
+                <p className="text-lg font-bold">じゃ(広島の方言)</p>
                 <p className="text-base">身近にも使ってる人よくいるよね!どういう意味なんだろうね</p>
             </div>
             <div className="w-4/5 max-w-100 p-4 shadow-[0_2px_8px_rgba(0,0,0,0.08)] flex flex-col gap-4">
