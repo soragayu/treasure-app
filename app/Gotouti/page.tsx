@@ -4,7 +4,7 @@ import { mincho } from "@/app/ui/fonts";
 
 export default function Gotouti() {
     return (
-        <div className="w-full h-full bg-[#f7f7f7] py-8 flex flex-col items-center gap-8">
+        <div className="w-full h-full bg-[#f7f7f7] pt-8 flex flex-col items-center gap-8">
             <div className="w-full max-w-100 flex items-center justify-center">
                 <Image src="/rogo.png" alt="rogo" width={4096} height={4096} className="w-1/10" />
                 <p className="text-base font-bold">方言ジャパン</p>
@@ -53,6 +53,7 @@ export default function Gotouti() {
                 <p className="text-base">方言には色々な種類があって面白いですね。最後にこれまで出てきた方言を使って一文書いてみました！</p>
                 <p className="text-lg font-bold">名っこをてぃーち飛ばしてどぅむん</p>
             </div>
+            <Image src="/banner1.jpg" alt="banner" width={3712} height={1152} className="w-full max-w-100" />
         </div>
     );
 }

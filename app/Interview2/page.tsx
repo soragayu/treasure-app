@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function InterviewStyleB() {
     return (
-        <div className="w-full p-8 bg-white flex flex-col items-center gap-8">
+        <div className="w-full px-8 pt-8 bg-white flex flex-col items-center gap-8">
             <p>LIFE<span className="text-[#16b9e7]">.ノート</span></p>
 
             {/* タイトル＆アイキャッチ */}
@@ -96,6 +96,7 @@ export default function InterviewStyleB() {
                     次のお休みには、お気に入りの一客を探しに小さな工房や器屋さんを巡ってみるのもいいかもしれませんね。
                 </p>
             </div>
+            <Image src="/banner4.jpg" alt="banner" width={4110} height={799} className="max-w-100 w-full" />
         </div>
     );
 }

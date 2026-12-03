@@ -4,7 +4,7 @@ import { mincho } from "@/app/ui/fonts";
 
 export default function InterviewPage() {
     return (
-        <div className="w-full h-full bg-[#f7f7f7] py-8 flex flex-col items-center gap-8">
+        <div className="w-full h-full bg-[#f7f7f7] pt-8 flex flex-col items-center gap-8">
             {/* ヘッダー */}
             <div className="w-full max-w-100 flex items-center justify-center gap-2">
                 <Image src="/rogo3.jpg" alt="logo" width={706} height={750} className="w-1/10" />
@@ -80,6 +80,7 @@ export default function InterviewPage() {
                 </p>
                 <p className="text-sm font-bold text-[#5e5e5e]">取材・文：編集部</p>
             </div>
+            <Image src="/banner2.jpg" alt="banner" width={4118} height={763} className="max-w-100 w-full" />
         </div>
     );
 }

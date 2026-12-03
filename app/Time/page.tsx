@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Time() {
     return (
-        <div className="w-full p-8 bg-white flex flex-col items-center gap-8">
+        <div className="w-full px-8 pt-8 bg-white flex flex-col items-center gap-8">
             <p >SKY<span className="text-[#16b9e7]">.トリップ</span></p>
             <div className="w-full max-w-100">
                 <Image src="/rondon.jpg" alt="rondon" width={1206} height={896} />
@@ -66,6 +66,7 @@ export default function Time() {
                     <br />ところで、『このまとめ記事の目次』の左にあるロゴ、矢印が書いており少し独特な見た目をしていますね。もしかしたらこのロゴに何か意味が隠されているのかも知れませんね...
                 </p>
             </div>
+            <Image src="/banner3.jpg" alt="banner" width={4118} height={799} className="max-w-100 w-full" />
         </div>
     )
 }

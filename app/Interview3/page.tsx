@@ -10,7 +10,7 @@ export default function InterviewKomonjo() {
             </div>
 
             <div className="w-full flex justify-center">
-                <div className="max-w-100 w-full p-4">
+                <div className="max-w-100 w-full px-4 pt-4">
                     <div className={`w-full border h-full ${yuji_syuku.className} flex flex-col items-center gap-6 py-4`}>
 
                         {/* タイトル枠 */}
@@ -81,6 +81,7 @@ export default function InterviewKomonjo() {
                         </div>
 
                     </div>
+                    <Image src="/banner6.jpg" alt="banner" width={3168} height={1344} className="max-w-100 w-full" />
                 </div>
             </div>
         </>
