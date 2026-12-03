@@ -29,13 +29,16 @@ export default function Pass() {
     const handleUnlock = () => {
         if (camera === 1 && date === 2 && password === "イプシロン") {
             setVideo(1);
-            alert("12:00")
+            alert("映像が見つかりました");
         } else if (camera === 5 && date === 2 && password === "シグマ") {
             setVideo(2);
+            alert("映像が見つかりました");
         } else if (camera === 4 && date === 3 && password === "ガンマ") {
             setVideo(3);
+            alert("映像が見つかりました");
         } else if (camera === 1 && date === 3 && password === "ラムダ") {
             setVideo(4);
+            alert("映像が見つかりました");
         } else {
             alert("映像がありません");
         }
