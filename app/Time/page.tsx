@@ -17,7 +17,7 @@ export default function Time() {
                 <div className="text-sm text-[#757575] tracking-widest">
                     <p>- ビッグ・ベン</p>
                     <p>- 時順の返鐘</p>
-                    <p>- JRの逆鐘</p>
+                    <p>- SRの逆鐘</p>
                     <p>- 色針あわせ</p>
                     <p>- クレムリンタワー</p>
                     <p>- 9番ベルニ</p>

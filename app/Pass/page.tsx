@@ -12,11 +12,11 @@ type Camera = {
 
 const CAMERAS: Camera[] = [
     { id: 1, name: "太子倉庫", cameraNumber: "CAM-01", link: "/Gotouti" },
-    { id: 2, name: "大阪警察署", cameraNumber: "CAM-02", link: "/Interview2" },
-    { id: 3, name: "大阪湾", cameraNumber: "CAM-03", link: "/Interview" },
-    { id: 4, name: "万博公園", cameraNumber: "CAM-04", link: "/Girisya" },
-    { id: 5, name: "関西空港", cameraNumber: "CAM-05", link: "/Time" },
-    { id: 6, name: "羽田空港", cameraNumber: "CAM-06", link: "/Interview3" },
+    { id: 2, name: "能勢", cameraNumber: "CAM-02", link: "/Interview2" },
+    { id: 3, name: "大仙公園", cameraNumber: "CAM-03", link: "/Interview" },
+    { id: 4, name: "大阪城", cameraNumber: "CAM-04", link: "/Girisya" },
+    { id: 5, name: "万博公園", cameraNumber: "CAM-05", link: "/Time" },
+    { id: 6, name: "関西空港", cameraNumber: "CAM-06", link: "/Interview3" },
 ];
 
 export default function Pass() {
@@ -61,23 +61,23 @@ export default function Pass() {
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                     <div onClick={() => setCamera(2)} className={`w-full py-2 px-4 bg-[#111822] flex justify-between border rounded-xl ${camera === 2 ? "border-[#02e5a0]" : "border-[#94a3b8]"}`}>
-                        <p className={` ${camera === 2 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 2 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-02<span className="text-white text-base font-bold">大阪警察署</span></p>
+                        <p className={` ${camera === 2 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 2 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-02<span className="text-white text-base font-bold">能勢</span></p>
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                     <div onClick={() => setCamera(3)} className={`w-full py-2 px-4 bg-[#111822] flex justify-between border rounded-xl ${camera === 3 ? "border-[#02e5a0]" : "border-[#94a3b8]"}`}>
-                        <p className={` ${camera === 3 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 3 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-03<span className="text-white text-base font-bold">大阪湾</span></p>
+                        <p className={` ${camera === 3 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 3 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-03<span className="text-white text-base font-bold">大仙公園</span></p>
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                     <div onClick={() => setCamera(4)} className={`w-full py-2 px-4 bg-[#111822] flex justify-between border rounded-xl ${camera === 4 ? "border-[#02e5a0]" : "border-[#94a3b8]"}`}>
-                        <p className={` ${camera === 4 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 4 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-04<span className="text-white text-base font-bold">万博公園</span></p>
+                        <p className={` ${camera === 4 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 4 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-04<span className="text-white text-base font-bold">大阪城</span></p>
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                     <div onClick={() => setCamera(5)} className={`w-full py-2 px-4 bg-[#111822] flex justify-between border rounded-xl ${camera === 5 ? "border-[#02e5a0]" : "border-[#94a3b8]"}`}>
-                        <p className={` ${camera === 5 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 5 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-05<span className="text-white text-base font-bold">関西空港</span></p>
+                        <p className={` ${camera === 5 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 5 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-05<span className="text-white text-base font-bold">万博公園</span></p>
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                     <div onClick={() => setCamera(6)} className={`w-full py-2 px-4 bg-[#111822] flex justify-between border rounded-xl ${camera === 6 ? "border-[#02e5a0]" : "border-[#94a3b8]"}`}>
-                        <p className={` ${camera === 6 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 6 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-06<span className="text-white text-base font-bold">羽田空港</span></p>
+                        <p className={` ${camera === 6 ? "text-[#02e5a0]" : "text-[#94a3b8]"} text-base flex items-center gap-2`}>{camera === 6 ? <span className="material-symbols-outlined text-[#02e5a0]">radio_button_checked</span> : <span className="material-symbols-outlined text-[#94a3b8]">radio_button_unchecked</span>} CAM-06<span className="text-white text-base font-bold">関西空港</span></p>
                         <p className="text-[#94a3b8] text-sm px-2 bg-[#1c2835] flex items-center rounded">LOCKED</p>
                     </div>
                 </div>
@@ -123,7 +123,7 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-lg font-bold">18:00 大阪警察署</p>
+                            <p className="text-white text-lg font-bold">18:00 万博公園</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
                     </div>
@@ -132,7 +132,7 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-lg font-bold">3:00 万博公園</p>
+                            <p className="text-white text-lg font-bold">3:00 大阪城</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
                     </div>
