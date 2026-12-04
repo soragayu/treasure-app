@@ -24,9 +24,9 @@ export default function Girisya() {
                                 <div className="w-full p-2 px-6 border flex flex-col items-center gap-1">
                                     <p className="bg-[#B22D35] p-1 rounded text-sm text-white">今日の格言</p>
                                     <div className="w-full flex flex-col items-start text-xs">
-                                        <p>青は珊瑚、黄は獅子とす</p>
+                                        <p>壱;青は珊瑚、黄は獅子とす</p>
                                         <p>さらば、緑は何たるか</p>
-                                        <p>黄は緑へ猛進せし後、青を見つけて直進す</p>
+                                        <p>弍;黄は緑へ猛進せし後、青を見つけて直進す</p>
                                         <p>その通った道を黒く染めし時</p>
                                         <p>それにこそ求むるパスワードは宿る</p>
                                     </div>
