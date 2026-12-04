@@ -132,6 +132,7 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
+                            <p className="text-white text-base">この動画を見たら一度報告しよう!</p>
                             <p className="text-white text-lg font-bold">3:00 大仙公園</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
@@ -141,7 +142,6 @@ export default function Pass() {
                     <div className="w-full flex flex-col gap-4">
                         <p className="text-[#94a3b8] text-base">04 // OPEN VIDEO</p>
                         <div>
-                            <p className="text-white text-base">この動画を見たら一度報告しよう!</p>
                             <p className="text-white text-lg font-bold">11:00 太子倉庫</p>
                             <video src="/movie2.mov" controls loop playsInline className="w-full rounded-xl border border-[#94a3b8] bg-black" />
                         </div>
