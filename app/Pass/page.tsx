@@ -88,16 +88,16 @@ export default function Pass() {
                     </div>
                     <div className="w-full flex gap-1 justify-between">
                         <div onClick={() => setDate(1)} className={`w-1/4 border ${date === 1 ? "border-[#02e5a0]" : "border-[#94a3b8]"} bg-[#111822] rounded-xl p-2 flex flex-col justify-center items-center`}>
-                            <p className={`text-base ${date === 1 ? "text-[#02e5a0]" : "text-white"}`}>11/29</p>
-                            <p className={`text-sm ${date === 1 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>SUN</p>
+                            <p className={`text-base ${date === 1 ? "text-[#02e5a0]" : "text-white"}`}>12/04</p>
+                            <p className={`text-sm ${date === 1 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>FRI</p>
                         </div>
                         <div onClick={() => setDate(2)} className={`w-1/4 border ${date === 2 ? "border-[#02e5a0]" : "border-[#94a3b8]"} bg-[#111822] rounded-xl p-2 flex flex-col justify-center items-center`}>
-                            <p className={`text-base ${date === 2 ? "text-[#02e5a0]" : "text-white"}`}>11/30</p>
-                            <p className={`text-sm ${date === 2 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>MON</p>
+                            <p className={`text-base ${date === 2 ? "text-[#02e5a0]" : "text-white"}`}>12/05</p>
+                            <p className={`text-sm ${date === 2 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>SAT</p>
                         </div>
                         <div onClick={() => setDate(3)} className={`w-1/4 border ${date === 3 ? "border-[#02e5a0]" : "border-[#94a3b8]"} bg-[#111822] rounded-xl p-2 flex flex-col justify-center items-center`}>
-                            <p className={`text-base ${date === 3 ? "text-[#02e5a0]" : "text-white"}`}>12/01</p>
-                            <p className={`text-sm ${date === 3 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>TUE</p>
+                            <p className={`text-base ${date === 3 ? "text-[#02e5a0]" : "text-white"}`}>12/06</p>
+                            <p className={`text-sm ${date === 3 ? "text-[#02e5a0]" : "text-[#94a3b8]"}`}>SUN</p>
                         </div>
                     </div>
                 </div>
