@@ -53,7 +53,7 @@ export default function Timer() {
     // 14時台（PM 02:00〜02:59）の間表示する
     // ※「14:00の1分間だけ」なら hours24 === 14 && minutes === 0
     // ※「14:00以降ずっと」なら hours24 >= 14
-    const showMessage = hours24 === 14 && minutes === 0;
+    const showMessage = hours12 === 2 && minutes === 0;
 
     return (
         <div className="flex h-screen w-full flex-col items-center justify-center bg-[#6a7260] text-[#1a1f16]">
