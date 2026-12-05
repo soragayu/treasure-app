@@ -1,45 +1,40 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { createRealtimeClient, type SealedLiveQuery } from "@neon/realtime/client";
-import { RealtimeProvider, useLiveQuery } from "@neon/realtime-react";
 import { dseg, dseg14 } from "../ui/fonts";
 
-type ClockRow = {
-    offset_seconds: number;
-};
-
-type Props = {
-    sealedQuery: SealedLiveQuery<ClockRow>;
-};
-
-export default function Timer({ sealedQuery }: Props) {
-    const [client] = useState(() =>
-        createRealtimeClient({
-            url: process.env.NEXT_PUBLIC_NEON_REALTIME_URL!,
-        })
-    );
-
-    return (
-        <RealtimeProvider client={client}>
-            <TimerDisplay sealedQuery={sealedQuery} />
-        </RealtimeProvider>
-    );
-}
-
-function TimerDisplay({ sealedQuery }: Props) {
-    const { data } = useLiveQuery(sealedQuery);
-    const offsetSeconds = data?.[0]?.offset_seconds ?? 0;
+export default function Timer() {
+    const [offsetSeconds, setOffsetSeconds] = useState(0);
 
     // 初期値を 0秒（AM 00:00）に設定
     const [totalSeconds, setTotalSeconds] = useState(0);
 
+    // 1秒ごとに時計を進める
     useEffect(() => {
         const timer = setInterval(() => {
             setTotalSeconds((prev) => (prev + 1) % 86400);
         }, 1000);
 
         return () => clearInterval(timer);
+    }, []);
+
+    // 1秒ごとにサーバーから最新のズレを取得する
+    useEffect(() => {
+        const fetchOffset = async () => {
+            try {
+                const res = await fetch("/api/clock", { cache: "no-store" });
+                if (!res.ok) return;
+                const data = await res.json();
+                setOffsetSeconds(data.offsetSeconds ?? 0);
+            } catch {
+                // 通信エラー時は無視（次の1秒後に再試行される）
+            }
+        };
+
+        fetchOffset();
+        const poller = setInterval(fetchOffset, 1000);
+
+        return () => clearInterval(poller);
     }, []);
 
     // ローカルの経過秒数 + スマホからのズレ（0〜86399に収める）

@@ -16,11 +16,11 @@ export default function Time() {
                 </div>
                 <div className="text-sm text-[#757575] tracking-widest">
                     <p>- ビッグ・ベン</p>
-                    <p>- 時順の返鐘</p>
-                    <p>- SRの逆鐘</p>
-                    <p>- 色針あわせ</p>
+                    <p>- 刻順ノ裏楼</p>
+                    <p>- SRノ逆鐘</p>
+                    <p>- 色ノ時計返</p>
                     <p>- クレムリンタワー</p>
-                    <p>- 9番ベルニ</p>
+                    <p>- Q番ベルニ</p>
                     <p>- 永遠ヲ刻ム</p>
                 </div>
             </div>
@@ -30,17 +30,17 @@ export default function Time() {
                 <p className="text-sm px-4 text-[#757575]">イギリスのロンドンにある時計塔。毎日正午にチャイムのような鐘の音を鳴らす</p>
             </div>
             <div className="w-full max-w-100 flex flex-col gap-2">
-                <p className="font-semibold px-4 border-l-4 border-[#F067A6]">時順の返鐘</p>
+                <p className="font-semibold px-4 border-l-4 border-[#F067A6]">刻順ノ裏楼</p>
                 <Image src="/cheko.jpg" alt="cheko" width={1206} height={895} />
                 <p className="text-sm px-4 text-[#757575]">チェコのプラハにある天文時計。文字盤が特徴的である歴史的な天文時計</p>
             </div>
             <div className="w-full max-w-100 flex flex-col gap-2">
-                <p className="font-semibold px-4 border-l-4 border-[#65BBE9]">SRの逆鐘</p>
+                <p className="font-semibold px-4 border-l-4 border-[#65BBE9]">SRノ逆鐘</p>
                 <Image src="/suis.jpg" alt="suis" width={1206} height={789} />
                 <p className="text-sm px-4 text-[#757575]">スイスの首都ベルンにある時計台。時刻の他に月、日、曜日、星座、月の位置も表す立派なもの</p>
             </div>
             <div className="w-full max-w-100 flex flex-col gap-2">
-                <p className="font-semibold px-4 border-l-4 border-[#FF0000]">色針あわせ</p>
+                <p className="font-semibold px-4 border-l-4 border-[#FF0000]">色ノ時計返</p>
                 <Image src="/furansu.jpg" alt="furansu" width={1206} height={796} />
                 <p className="text-sm px-4 text-[#757575]">フランスのルーアンにある大時計。ルーアンで最も賑やかな通りにあるこの時計は、この街の目印ともなっている</p>
             </div>
